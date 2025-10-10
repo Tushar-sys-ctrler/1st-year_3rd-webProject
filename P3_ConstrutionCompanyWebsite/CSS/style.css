@@ -1,0 +1,567 @@
+/*CSS Reset*/
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* Navigation Bar */
+
+#navbar{
+    display: flex;
+    align-items: center;
+    position: relative;
+    margin-top: 2.5%;
+}
+
+#navbar::before{
+    content: "";
+    position: absolute;
+    background-color: black;
+    top: 0px;
+    left: 0px;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+    opacity: 0.3;
+}
+
+/* logo */
+#logo{
+    margin: 5px 10px;
+    padding: 10px 9px;
+    text-align: center;
+    border: 2px solid tomato;
+    background-color: rgba(0, 0, 0, 0.6);
+    margin-left: 5%;
+}
+
+#logo1 {
+    font-size: 1.5rem;
+    margin: 0 auto;
+    display: block;
+    color: white;
+}
+
+#logo p{
+    font-size: 18px;
+    color: white;
+}
+
+/* Navigation Bar: List styling */
+
+#navbar ul{
+    display: flex;
+    border: 2px solid tomato;
+    padding: 0px 0px;
+    align-items: center;
+}
+
+
+#nav-links{
+    margin-left: 50%;
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+#navbar ul li{
+    list-style: none;
+    font-size: 1.15rem;
+    padding: 0;
+    margin: 0;
+}
+
+#navbar ul li a{
+    text-decoration: none;
+    display: block;
+    padding: 10px 12px;
+    align-items: center;
+    height: 100%;
+    color: white;
+}
+
+#navbar ul li a:hover{
+    background-color: white;
+    color: black;
+    cursor: pointer;
+    transition: background-color 0.5s;
+}
+#calling{
+    margin-left: 1px;
+    display: block;
+    padding: 12px 6px;
+    font-size: 1.15rem;
+    border: 2px solid tomato;
+    text-align: center;
+    align-content: center;
+    background-color: tomato;
+}
+#calling:hover{
+    background-color: black;
+    color: tomato;
+    cursor: pointer;
+    transition: background-color 0.5s;
+}
+
+/* Home */
+
+#home{
+    margin-top: 7%;
+    display: flex;
+    flex-direction: column;
+    margin-left: 7%;
+    display: inline-block;
+    width: 45%;
+}
+
+#home::before{
+    content: "";
+    position: absolute;
+    background: url(../GIF/12888888_1920_1080_30fps.gif) no-repeat center center/cover;
+    height: 750px;
+    width: 100%;
+    top: 0px;
+    left: 0px;
+    z-index: -1;
+    opacity: 1;
+}
+
+#title h1{
+    font-size: 5.5rem;
+    padding: 10px;
+    box-sizing: border-box;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+    font-family: "Funnel Sans", serif;
+}
+
+#title p{
+    font-size: 2rem;
+    padding: 10px;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+    font-family: "Funnel Sans", serif;
+}
+
+.btn{
+    padding: 10px;
+    margin-top: 20px;
+    display: inline-block;
+}
+
+#btn1{
+    background-color: tomato;
+    padding: 20px 40px;
+    border: 2px solid tomato;
+}
+
+#btn2{
+    border: 1px solid white;
+    padding: 20px 40px;
+    background: none;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+#btn1:hover{
+    background-color: black;
+    border: 2px solid tomato;
+    color: tomato;
+    cursor: pointer;
+    transition: background-color 0.5s;
+}
+
+#btn2:hover{
+    background-color: tomato;
+    border: 2px solid tomato;
+    color: black;
+    cursor: pointer;
+    transition: background-color 0.5s;
+    text-shadow: 0px 0px 0px black;
+}
+
+/* Working list */
+
+#works{
+    margin: 200px auto;
+}
+
+#about{
+    display: flex;
+    margin: 20px 115px;
+}
+
+#what{
+    margin: 0px 0px;
+    margin-right: 55%;
+}
+
+#what p{
+    font-size: 2rem;
+    font-family: "Funnel Sans", serif;
+}
+
+#what h3{
+    font-size: 3.3rem;
+    color: tomato;
+    font-family: "Funnel Sans", serif;
+}
+
+#btn3{
+    padding: 20px;
+    background-color: tomato;
+    border: 2px solid tomato;
+    width: 10%;
+    height: 5%;
+}
+
+#btn3:hover{
+    cursor: pointer;
+    background-color: white;
+    border: 2px solid black;
+    transition: background-color 0.5s;
+}
+
+.workdone{
+    display: flex;
+}
+
+.description{
+    display: inline-block;
+    width: 45%;
+    margin: 30px 70px;
+    padding: 0px 10px;
+}
+
+.description h2{
+    font-size: 2.5rem;
+    padding: 0px 105px;
+    font-family: "Funnel Sans", serif;
+}
+
+.description p{
+    font-size: 1.5rem;
+    padding: 45px 115px;
+    font-family: "Quicksand", serif;
+}
+
+.photo1{
+    width: 40%;
+    height: 30%;
+    margin-left: 85px;
+}
+
+#infra{
+    margin-top: 125px;
+}
+
+#resi{
+    margin-top: 138px;
+    display: block;
+}
+
+#resi img{
+    height: 555px;
+}
+
+#place{
+    margin-top: 125px;
+}
+
+#photo2{
+    margin-top: 80px;
+}
+
+#photo2 img{
+    display: block;
+    margin: auto;
+    width: 270px;
+}
+
+/* Datas */
+
+#details{
+    /*margin: 60px;
+    margin-top: 35px;*/
+    margin: 0;
+    padding: 0;
+    min-width: 400px;
+    position: relative;
+}
+
+.details1 h4{
+    font-size: 3rem;
+    margin: 60px;
+    margin-top: 35px;
+    color: white;
+    text-shadow: 2px 2px 2px #000000;
+    text-decoration: double;
+    font-family: "Funnel Sans", serif;
+}
+
+.details1 h2{
+    font-size: 3.5rem;
+    color: tomato;
+    margin: 60px;
+    margin-top: 35px;
+    text-shadow: 2px 2px 2px #000000;
+    font-family: "Funnel Sans", serif;
+}
+
+.details1 p{
+    font-size: 1.5rem;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    margin: 60px;
+    margin-top: 35px;
+    color: white;
+    text-shadow: 2px 2px 2px #000000;
+    font-family: "Funnel Sans", serif;
+}
+
+.data{
+    display: flex;
+    color: white;
+    text-shadow: 2px 2px 2px #000000;
+}
+
+.number{
+    padding: 22px 78px;
+    font-size: 1.8rem;
+    font-family: "Funnel Sans", serif;
+}
+
+.sign{
+    margin: 20px 10px;
+    margin-top: 95px;
+    font-size: 1.5rem;
+    margin: 60px;
+    color: white;
+    text-shadow: 2px 2px 2px #000000;
+}
+
+#details::before{
+    content: "";
+    position: absolute;
+    background: url(../IMAGES/Untitled_6_x_4_in_5_1024x1024.webp) no-repeat center center/cover;
+    height: 110%;
+    width: 100%;
+    top: 0px;
+    left: 0px;
+    z-index: -1;
+    opacity: 1;
+}
+
+/* Services */
+
+.services{
+    margin: 160px 40px;
+}
+
+.range{
+    display: flex;
+}
+
+#serve{
+    width: 40%;
+}
+
+#serve > h5{
+    font-size: 2rem;
+    font-family: "Funnel Sans", serif;
+}
+
+#serve > h1{
+    font-size: 2.7rem;
+    padding: 12px 0px;
+    color: tomato;
+    font-family: "Funnel Sans", serif;
+}
+
+#serve > p{
+    padding: 15px 0px;
+    padding-right: 192px;
+    font-size: 1.5rem;
+    font-family: "Funnel Sans", serif;
+}
+
+#btn5{
+    /* margin-top: 70px; */
+    margin-left: 880px;
+    width: 10%;
+    height: 70px;
+    align-self: center;
+    background-color: tomato;
+    border: 2px solid tomato;
+}
+
+#btn5:hover{
+    background-color: white;
+    border: 2px solid black;
+    transition: background-color 0.5s;
+    cursor: pointer;
+}
+
+.grid{
+    margin-top: 50px;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-gap: 1rem;
+}
+
+.box{
+    justify-items: center;
+    margin: 25px;
+    font-family: "Funnel Sans", serif;
+}
+
+/* Projects */
+
+.projects{
+    margin: 10px 100px;
+}
+
+#underprojects h4{
+    font-size: 2rem;
+    padding: 15px 0px;
+    font-family: "Funnel Sans", serif;
+}
+
+#underprojects h2{
+    font-size: 3.6rem;
+    color: tomato;
+    padding: 20px 0px;
+    font-family: "Funnel Sans", serif;
+}
+
+#underprojects p{
+    font-size: 1.2rem;
+    width: 40%;
+    line-height: 200%;
+    font-family: "Funnel Sans", serif;
+}
+
+.images{
+    display: grid;
+    margin-top: 30px;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.image1{
+    padding: 10px;
+}
+
+.image1 img{
+    width: 100%;
+}
+
+#i2{
+    height: 99%;
+}
+
+#i3{
+    height: 99%;
+}
+
+.sub{
+    display: grid;
+    place-items: center;
+    text-align: center;
+    height: 100%;
+    font-family: "Funnel Sans", serif;
+}
+
+/* Client */
+
+.client{
+    margin: 65px 10px;
+}
+
+#client{
+    text-align: center;
+}
+
+#client h4{
+    font-size: 1.5rem;
+    font-family: "Funnel Sans", serif;
+}
+
+#client h2{
+    font-size: 3rem;
+    color: tomato;
+    font-family: "Funnel Sans", serif;
+}
+
+#clientimage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+/*footer*/
+
+.lower{
+    display: grid;
+    grid-template-columns: 3fr 2fr 2fr 2fr 2fr;
+    margin: 40px;
+}
+
+#log{
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+#d1{
+    text-align: center;
+}
+
+#d2{
+    padding: 10px;
+}
+
+#d3{
+    padding: 10px;
+}
+
+#d4{
+    padding: 10px;
+}
+
+#d4 p{
+    padding: 20px 0px;
+}
+
+#d3 p{
+    padding: 20px 0px;
+}
+
+#d2 p{
+    padding: 20px 0px;
+}
+
+#d5{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+}
+
+#d5 button{
+    background-color: tomato;
+    width: 50%;
+    height: 45%;
+    border: 2px solid tomato;
+}
+
+#d5 button:hover{
+    cursor: pointer;
+    background-color: white;
+    border: 2px solid black;
+    transition: background-color 0.5s;
+}
+
+footer{
+    text-align: center;
+    background-color: gray;
+}

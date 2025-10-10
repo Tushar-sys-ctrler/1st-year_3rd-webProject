@@ -1,0 +1,23 @@
+#ph1{
+    margin-left: 0px;
+}
+
+#nav-links{
+    margin-left: 25%;
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+#serve{
+    width: 120%;
+}
+
+#btn5 {
+    /* margin-top: 70px; */
+    margin-left: 400px;
+    width: 20%;
+    height: 70px;
+    align-self: center;
+    background-color: tomato;
+    border: 2px solid tomato;
+}

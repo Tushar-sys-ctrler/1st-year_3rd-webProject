@@ -1,0 +1,13 @@
+* {
+    outline: 1px solid red;
+
+}
+
+#ph1 img{
+    width: 100%;
+}
+.number {
+    padding: 11px 24px;
+    font-size: 1.8rem;
+    font-family: "Funnel Sans", serif;
+}

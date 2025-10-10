@@ -1,0 +1,10 @@
+#nav-links{
+    margin-left: 40%;
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+#resi img {
+    height: 500px;
+    margin-top: 85px;
+}
